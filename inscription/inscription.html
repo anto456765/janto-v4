@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription/Connexion</title>
+    <link rel="shortcut icon" href="../assets/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://kit.fontawesome.com/b2911a96f0.js" crossorigin="anonymous"></script>
+</head>
+<body id="page-inscription">
+    <main>
+        <div class="box-form">
+            <div class="box-btn">
+                <div id="base-mobile" class="base-mobile"></div>
+                <button id="btn-i" class="btn-i">Inscription</button>
+                <button id="btn-c" class="btn-c">Connexion</button>
+            </div>
+
+            <form action="" method="post" id="form-i" class="form-i">
+                <input type="email" name="email-i" id="email-i" required>
+                <label for="email-i">Adresse e-mail</label>
+                <button type="submit">Suivant</button>
+            </form>
+
+            <form action="" method="post" id="form-c" class="form-c">
+                <input type="email" name="email-c" id="email-c" required>
+                <label for="email-c">Adresse e-mail</label>
+                <input type="password" name="password-c" id="password-c">
+                <label for="password-c">Mot de passe</label>
+                <div id="infos-sup">
+                    <a href="#">Mot de passe oublié</a>
+                    <input type="checkbox" name="remember" id="remember">
+                    <label for="remember">Resté connecté</label>
+                </div>
+                <button type="submit">Connexion</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
